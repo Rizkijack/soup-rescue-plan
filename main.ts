@@ -6,7 +6,7 @@ import { join } from "node:path";
 const STEPS = [
   "1. Stir 2 cups water into the pot with 2 peeled, diced potatoes; simmer partly covered 12 minutes.",
   "2. Add 1 teaspoon sugar and 1 tablespoon lemon juice or vinegar.",
-  "3. Taste a spoonful with potato, not just broth. Still sharp? Add 1 cup water and simmer 3 minutes.",
+  "3. Taste a spoonful with potato, not just broth; add no salt or stock. Still sharp? Add 1 cup water and simmer 3 minutes.",
   "4. Off the heat, stir in 1/4 cup cream or milk, or 2 tablespoons butter.",
   "5. Add 1 cup frozen peas, cover 2 minutes, then serve hot with bread, passing plain yogurt.",
 ];
